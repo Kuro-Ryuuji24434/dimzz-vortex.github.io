@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microsite Shibou Yuugi - Muhammad Akbar Prasetyo</title>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --card: #1a1d27;
+      --accent: #6366f1;
+      --accent2: #22d3ee;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.7;
+    }
+    .page { display: none; min-height: 100vh; padding: 2rem 1rem 6rem; }
+    .page.active { display: block; }
+    .container { max-width: 900px; margin: 0 auto; }
+    h1 {
+      font-size: 2.6rem;
+      text-align: center;
+      background: linear-gradient(90deg, var(--accent2), var(--accent));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin: 1.5rem 0;
+      font-weight: 800;
+    }
+    h2 { font-size: 1.8rem; margin: 1.5rem 0 1rem; color: #fff; border-bottom: 2px solid var(--accent); padding-bottom: 0.4rem; }
+    h3 { color: var(--accent2); margin: 1.2rem 0 0.6rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid #2d3340;
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin: 1.2rem 0;
+    }
+    img.main-img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      display: block;
+      margin: 1rem auto;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    video {
+      width: 100%;
+      max-width: 800px;
+      border-radius: 14px;
+      margin: 1rem auto;
+      display: block;
+      background: #000;
+    }
+    .logo {
+      width: 180px;
+      height: auto;
+      display: block;
+      margin: 1rem auto;
+      border-radius: 10px;
+      background: white;
+      padding: 8px;
+    }
+    ul { margin-left: 1.2rem; }
+    li { margin: 0.4rem 0; }
+    .nav {
+      position: fixed;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(26,29,39,0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid #374151;
+      border-radius: 999px;
+      padding: 0.4rem;
+      display: flex;
+      gap: 0.3rem;
+      z-index: 100;
+    }
+    .nav button {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .nav button.active { background: var(--accent); color: white; }
+    .placeholder {
+      border: 2px dashed var(--accent);
+      background: #1e2230;
+      color: var(--muted);
+      text-align: center;
+      padding: 2rem;
+      border-radius: 12px;
+      margin: 1rem 0;
+    }
+    footer { text-align: center; margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+
+  <!-- HALAMAN 1: Penjelasan Anime -->
+  <section id="halaman1" class="page active">
+    <div class="container">
+      <h1>Shibou Yuugi<br><small style="font-size:0.5em; color:var(--muted);">Playing Death Games to Put Food on the Table</small></h1>
+
+      <!-- TEMPAT FOTO ANIME: Ganti src di bawah dengan URL foto anime Shibou Yuugi -->
+      <!-- Contoh format yang benar: <img src="https://contoh.com/foto-yuuki.jpg" alt="Yuuki Shibou Yuugi" class="main-img"> -->
+      <div class="placeholder">
+        <p><strong>Tempat Foto Anime</strong></p>
+        <p>Ganti kode di bawah ini dengan URL foto yang kamu punya:</p>
+        <code><img src="PASTE_URL_FOTO_ANIME_DISINI" alt="Shibou Yuugi" class="main-img"></code>
+      </div>
+      <!-- Hapus div placeholder di atas dan aktifkan baris di bawah setelah menempelkan URL -->
+      <!-- <img src="PASTE_URL_FOTO_ANIME_DISINI" alt="Shibou Yuugi" class="main-img"> -->
+
+      <div class="card">
+        <h2>Tentang Anime</h2>
+        <p>
+          <strong>Shibou Yuugi de Meshi wo Kuu.</strong> (死亡遊戯で飯を食う。) atau dalam bahasa Inggris 
+          <em>Playing Death Games to Put Food on the Table</em> adalah anime adaptasi dari light novel karya 
+          <strong>Yūshi Ukai</strong> dengan ilustrasi oleh <strong>Nekometaru</strong>.
+        </p>
+        <p>
+          Anime ini diproduksi oleh <strong>Studio DEEN</strong>, disutradarai oleh <strong>Sōta Ueno</strong>, 
+          dengan series composition oleh Rintarou Ikeda dan character design oleh Eri Osada. Musik oleh Junichi Matsumoto.
+        </p>
+        <h3>Tanggal Rilis</h3>
+        <p>Tayang perdana pada <strong>7 Januari 2026</strong> di Jepang (TOKYO MX dan jaringan lainnya). 
+        Episode pertama berdurasi 60 menit. Total 11 episode, berakhir pada 18 Maret 2026.</p>
+      </div>
+
+      <div class="card">
+        <h2>Alur Cerita</h2>
+        <p>
+          Di dunia cerita ini, terdapat permainan berbahaya yang diadakan oleh kelompok elit. 
+          Peserta mengikuti permainan tersebut untuk mendapatkan hadiah uang. Tokoh utama bernama 
+          <strong>Yuki (幽鬼 / Yuki Sorimachi)</strong> adalah pemain profesional berusia 17 tahun yang 
+          ikut permainan karena kehidupan sehari-hari terasa membosankan dan ia ingin mencetak rekor 
+          bertahan hidup di 99 permainan.
+        </p>
+        <p>
+          Cerita dimulai ketika Yuki terbangun di sebuah mansion mewah dengan seragam maid bersama lima gadis lain. 
+          Mereka harus melewati berbagai tantangan di "Ghost House" untuk keluar. Yuki yang sudah berpengalaman 
+          mencoba membantu yang lain agar sebanyak mungkin bisa selamat.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Tokoh Utama & Perannya</h2>
+        <ul>
+          <li><strong>Yuki (幽鬼)</strong> — Tokoh utama. Pemain veteran yang tenang, strategis, dan profesional. Dia adalah yang paling berpengalaman di kelompok pertama.</li>
+          <li><strong>Aoi (青井)</strong> — Gadis pemalu dan pemula. Sering terlihat ragu dan membutuhkan dukungan dari yang lain.</li>
+          <li><strong>Kinko (金子)</strong> — Gadis yang bertanggung jawab dan dewasa. Dibesarkan di keluarga dengan ayah tunggal, sehingga lebih mandiri.</li>
+          <li><strong>Kokuto (黒糖)</strong> — Memiliki sifat yang suka berkelana. Berperan sebagai anggota kelompok yang aktif.</li>
+          <li><strong>Beniya (紅野)</strong> — Sudah bekerja sebagai orang dewasa. Membawa pengalaman hidup ke dalam permainan.</li>
+          <li><strong>Momono (桃乃)</strong> — Berkepribadian santai dan tidak terlalu panik. Menyeimbangkan suasana kelompok.</li>
+        </ul>
+        <p style="margin-top:1rem; color:var(--muted); font-size:0.95rem;">
+          Para tokoh ini adalah peserta di permainan Ghost House yang menjadi fokus awal anime.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALAMAN 2: Video + Foto + Identitas -->
+  <section id="halaman2" class="page">
+    <div class="container">
+      <h1>Trailer & Identitas</h1>
+
+      <div class="card">
+        <h2>Video Trailer / Game PV</h2>
+        <video controls>
+          <source src="yuuki-trailer.mp4" type="video/mp4">
+          Browser tidak mendukung pemutaran video.
+        </video>
+        <p style="text-align:center; color:var(--muted); margin-top:0.5rem;">
+          Game PV "Ghost House" dari anime Shibou Yuugi
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Foto Pendukung</h2>
+        <img src="logo-sekolah.png" alt="Logo SMP Muhammadiyah 1 Yogyakarta" class="logo">
+        <p style="text-align:center; color:var(--muted);">Logo Sekolah</p>
+      </div>
+
+      <div class="card">
+        <h2>Pemilik Situs</h2>
+        <p><strong>Nama:</strong> Muhammad Akbar Prasetyo</p>
+        <p><strong>Kelas:</strong> IX G</p>
+        <p><strong>Sekolah:</strong> SMP Muhammadiyah 1 Yogyakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALAMAN 3: Identitas Lengkap -->
+  <section id="halaman3" class="page">
+    <div class="container">
+      <h1>Identitas Pembuat</h1>
+      <div class="card" style="text-align:center;">
+        <img src="logo-sekolah.png" alt="Logo SMP Muhammadiyah 1 Yogyakarta" class="logo">
+        <h2>Muhammad Akbar Prasetyo</h2>
+        <p style="font-size:1.2rem; margin:0.5rem 0;"><strong>Kelas IX G</strong></p>
+        <p style="font-size:1.1rem;">SMP Muhammadiyah 1 Yogyakarta</p>
+        <p style="margin-top:1.5rem; color:var(--muted);">
+          Microsite ini dibuat sebagai tugas sekolah tentang anime Shibou Yuugi 
+          (Playing Death Games to Put Food on the Table).
+        </p>
+      </div>
+      <footer>
+        Dibuat oleh Muhammad Akbar Prasetyo • IX G • SMP Muhammadiyah 1 Yogyakarta
+      </footer>
+    </div>
+  </section>
+
+  <nav class="nav">
+    <button onclick="showPage('halaman1')" class="active" id="nav1">Halaman 1</button>
+    <button onclick="showPage('halaman2')" id="nav2">Halaman 2</button>
+    <button onclick="showPage('halaman3')" id="nav3">Halaman 3</button>
+  </nav>
+
+  <script>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+      const num = id.replace('halaman','');
+      document.getElementById('nav' + num).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
